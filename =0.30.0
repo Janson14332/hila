@@ -1,0 +1,5 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Requirement already satisfied: yapf in /root/miniconda3/envs/hila/lib/python3.7/site-packages (0.43.0)
+Requirement already satisfied: platformdirs>=3.5.1 in /root/miniconda3/envs/hila/lib/python3.7/site-packages (from yapf) (4.0.0)
+Requirement already satisfied: tomli>=2.0.1 in /root/miniconda3/envs/hila/lib/python3.7/site-packages (from yapf) (2.0.1)
+Requirement already satisfied: typing-extensions>=4.7.1 in /root/miniconda3/envs/hila/lib/python3.7/site-packages (from platformdirs>=3.5.1->yapf) (4.7.1)
